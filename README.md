@@ -8,6 +8,7 @@
 <p align="center">
   <a href="https://github.com/Sentry-Six/Dash-USB/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Sentry-Six/Dash-USB"></a>
   <a href="https://discord.gg/9QZEzVwdnt"><img alt="Discord" src="https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white"></a>
+  <a href="https://opencollective.com/sentry-six"><img alt="Open Collective" src="https://img.shields.io/badge/Open%20Collective-donate-7FADF2?logo=opencollective&logoColor=white"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue.svg"></a>
 </p>
 
@@ -151,6 +152,10 @@ contributors.
 - **Discord** — [discord.gg/9QZEzVwdnt](https://discord.gg/9QZEzVwdnt) — fastest help, real humans
 - **Issues** — [github.com/Sentry-Six/Dash-USB/issues](https://github.com/Sentry-Six/Dash-USB/issues) — reproducible bugs
 - **Site** — [sentry-six.com/dash-usb](https://sentry-six.com/dash-usb/)
+
+## Support
+
+Sentry Six is built by a small volunteer team. Donations through [Open Collective](https://opencollective.com/sentry-six) pay for our server, domains and Apple Developer account, and the rest goes to the hardware we test on. Every expense is public.
 
 ## License
 
