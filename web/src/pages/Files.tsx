@@ -530,7 +530,6 @@ export default function Files() {
             <FolderOpen className="h-4 w-4" />
             Upload Folder
           </button>
-          {/* @ts-expect-error webkitdirectory is non-standard but supported in all major browsers */}
           <input ref={folderUploadRef} aria-label="Choose folder to upload" type="file" multiple webkitdirectory="" className="hidden" onChange={handleUpload} />
         </div>
       </div>
