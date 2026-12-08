@@ -901,7 +901,7 @@ https://github.com/rust-cli/anstyle.git
 Copyright (c) Individual contributors
 MIT: the standard text in "Standard licence texts: MIT", above.
 
-anyhow 1.0.104 (MIT OR Apache-2.0)
+anyhow 1.0.105 (MIT OR Apache-2.0)
 https://github.com/dtolnay/anyhow
 MIT: the standard text in "Standard licence texts: MIT", above.
 
@@ -1228,17 +1228,17 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ~~~~
 
-clap 4.6.7 (MIT OR Apache-2.0)
+clap 4.6.10 (MIT OR Apache-2.0)
 https://github.com/clap-rs/clap
 Copyright (c) Individual contributors
 MIT: the standard text in "Standard licence texts: MIT", above.
 
-clap_builder 4.6.7 (MIT OR Apache-2.0)
+clap_builder 4.6.10 (MIT OR Apache-2.0)
 https://github.com/clap-rs/clap
 Copyright (c) Individual contributors
 MIT: the standard text in "Standard licence texts: MIT", above.
 
-clap_derive 4.6.7 (MIT OR Apache-2.0)
+clap_derive 4.6.9 (MIT OR Apache-2.0)
 https://github.com/clap-rs/clap
 Copyright (c) Individual contributors
 MIT: the standard text in "Standard licence texts: MIT", above.
@@ -1278,7 +1278,7 @@ https://github.com/RustCrypto/utils
 Copyright (c) 2020-2025 The RustCrypto Project Developers
 MIT: the standard text in "Standard licence texts: MIT", above.
 
-crc32fast 1.5.5 (MIT OR Apache-2.0)
+crc32fast 1.5.6 (MIT OR Apache-2.0)
 https://github.com/srijs/rust-crc32fast
 Copyright (c) 2018 Sam Rijs, Alex Crichton and contributors
 MIT: the standard text in "Standard licence texts: MIT", above.
@@ -1796,7 +1796,7 @@ https://github.com/cryptocorrosion/cryptocorrosion
 Copyright (c) 2019 The CryptoCorrosion Contributors
 MIT: the standard text in "Standard licence texts: MIT", above.
 
-proc-macro2 1.0.106 (MIT OR Apache-2.0)
+proc-macro2 1.0.107 (MIT OR Apache-2.0)
 https://github.com/dtolnay/proc-macro2
 MIT: the standard text in "Standard licence texts: MIT", above.
 
@@ -1815,17 +1815,17 @@ https://github.com/quinn-rs/quinn
 Copyright (c) 2018 The quinn Developers
 MIT: the standard text in "Standard licence texts: MIT", above.
 
-quote 1.0.45 (MIT OR Apache-2.0)
+quote 1.0.47 (MIT OR Apache-2.0)
 https://github.com/dtolnay/quote
 MIT: the standard text in "Standard licence texts: MIT", above.
 
-rand 0.10.3 (MIT OR Apache-2.0)
+rand 0.10.4 (MIT OR Apache-2.0)
 https://github.com/rust-random/rand
 Copyright 2018 Developers of the Rand project
 Copyright (c) 2014 The Rust Project Developers
 MIT: the standard text in "Standard licence texts: MIT", above.
 
---- rand 0.10.3: COPYRIGHT ---
+--- rand 0.10.4: COPYRIGHT ---
 Copyrights in the Rand project are retained by their contributors. No
 copyright assignment is required to contribute to the Rand project.
 
@@ -1845,7 +1845,7 @@ Copyright 2018 Developers of the Rand project
 Copyright (c) 2014 The Rust Project Developers
 MIT: the standard text in "Standard licence texts: MIT", above.
 
-rand 0.9.4: COPYRIGHT: the same text as rand 0.10.3: COPYRIGHT, above.
+rand 0.9.4: COPYRIGHT: the same text as rand 0.10.4: COPYRIGHT, above.
 
 rand_chacha 0.9.0 (MIT OR Apache-2.0)
 https://github.com/rust-random/rand
@@ -1853,7 +1853,7 @@ Copyright 2018 Developers of the Rand project
 Copyright (c) 2014 The Rust Project Developers
 MIT: the standard text in "Standard licence texts: MIT", above.
 
-rand_chacha 0.9.0: COPYRIGHT: the same text as rand 0.10.3: COPYRIGHT, above.
+rand_chacha 0.9.0: COPYRIGHT: the same text as rand 0.10.4: COPYRIGHT, above.
 
 rand_core 0.10.1 (MIT OR Apache-2.0)
 https://github.com/rust-random/rand_core
@@ -1877,7 +1877,7 @@ Copyright 2018 Developers of the Rand project
 Copyright (c) 2014 The Rust Project Developers
 MIT: the standard text in "Standard licence texts: MIT", above.
 
-rand_core 0.9.5: COPYRIGHT: the same text as rand 0.10.3: COPYRIGHT, above.
+rand_core 0.9.5: COPYRIGHT: the same text as rand 0.10.4: COPYRIGHT, above.
 
 rand_pcg 0.10.2 (MIT OR Apache-2.0)
 https://github.com/rust-random/rngs
@@ -1885,19 +1885,19 @@ Copyright (c) 2014-2017 Melissa O'Neill and PCG Project contributors
 Copyright 2018 Developers of the Rand project
 MIT: the standard text in "Standard licence texts: MIT", above.
 
-rand_pcg 0.10.2: COPYRIGHT: the same text as rand 0.10.3: COPYRIGHT, above.
+rand_pcg 0.10.2: COPYRIGHT: the same text as rand 0.10.4: COPYRIGHT, above.
 
-regex 1.13.1 (MIT OR Apache-2.0)
+regex 1.13.2 (MIT OR Apache-2.0)
 https://github.com/rust-lang/regex
 Copyright (c) 2014 The Rust Project Developers
 MIT: the standard text in "Standard licence texts: MIT", above.
 
-regex-automata 0.4.16 (MIT OR Apache-2.0)
+regex-automata 0.4.19 (MIT OR Apache-2.0)
 https://github.com/rust-lang/regex
 Copyright (c) 2014 The Rust Project Developers
 MIT: the standard text in "Standard licence texts: MIT", above.
 
-regex-syntax 0.8.11 (MIT OR Apache-2.0)
+regex-syntax 0.8.12 (MIT OR Apache-2.0)
 https://github.com/rust-lang/regex
 Copyright (c) 2014 The Rust Project Developers
 MIT: the standard text in "Standard licence texts: MIT", above.
@@ -2158,7 +2158,7 @@ syn 2.0.117 (MIT OR Apache-2.0)
 https://github.com/dtolnay/syn
 MIT: the standard text in "Standard licence texts: MIT", above.
 
-syn 3.0.2 (MIT OR Apache-2.0)
+syn 3.0.10 (MIT OR Apache-2.0)
 https://github.com/dtolnay/syn
 MIT: the standard text in "Standard licence texts: MIT", above.
 
@@ -2237,7 +2237,7 @@ https://github.com/tokio-rs/tokio
 Copyright (c) Tokio Contributors
 MIT: the standard text in "Standard licence texts: MIT", above.
 
-toml 1.2.1+spec-1.1.0 (MIT OR Apache-2.0)
+toml 1.2.3+spec-1.1.0 (MIT OR Apache-2.0)
 https://github.com/toml-rs/toml
 Copyright (c) Individual contributors
 MIT: the standard text in "Standard licence texts: MIT", above.
@@ -2247,7 +2247,7 @@ https://github.com/toml-rs/toml
 Copyright (c) Individual contributors
 MIT: the standard text in "Standard licence texts: MIT", above.
 
-toml_parser 1.1.5+spec-1.1.0 (MIT OR Apache-2.0)
+toml_parser 1.1.7+spec-1.1.0 (MIT OR Apache-2.0)
 https://github.com/toml-rs/toml
 Copyright (c) Individual contributors
 MIT: the standard text in "Standard licence texts: MIT", above.
